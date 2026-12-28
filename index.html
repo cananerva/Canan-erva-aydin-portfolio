@@ -463,6 +463,34 @@
             </a></li>
           </ul>
 
+          <p class="group-title">n8n projeleri</p>
+          <ul class="index">
+            <li><a href="#p-n8n-eposta">
+              <span class="t">Müşteri e-posta otomasyonu</span>
+              <span class="k">2026</span>
+              <span class="s">Müşterinin satış sürecindeki durumuna göre doğru e-postayı gönderir.</span>
+              <span class="open">Detay</span>
+            </a></li>
+            <li><a href="#p-n8n-destek">
+              <span class="t">Destek talebi sınıflandırma</span>
+              <span class="k">2026</span>
+              <span class="s">Gelen talepleri yapay zeka ile kategori ve önceliğe ayırır.</span>
+              <span class="open">Detay</span>
+            </a></li>
+            <li><a href="#p-n8n-deprem">
+              <span class="t">Deprem uyarı botu</span>
+              <span class="k">2026</span>
+              <span class="s">Seçilen konumun çevresindeki depremleri Telegram'dan bildirir.</span>
+              <span class="open">Detay</span>
+            </a></li>
+            <li><a href="#p-n8n-rapor">
+              <span class="t">GitHub haftalık raporu</span>
+              <span class="k">2026</span>
+              <span class="s">Haftalık commit etkinliğini her pazartesi e-postayla raporlar.</span>
+              <span class="open">Detay</span>
+            </a></li>
+          </ul>
+
           <p class="group-title">Ders projeleri</p>
           <ul class="index">
             <li><a href="#p-yas-tahmini">
@@ -636,6 +664,75 @@
       <li>Analiz ve sonuç raporu</li>
     </ul>
     <ul class="tags"><li>ROS</li><li>Gazebo</li><li>PPO</li><li>Otonom navigasyon</li><li>Sensör verisi</li></ul>
+  </div>
+</article>
+
+<article class="page" id="p-n8n-eposta" data-from="projeler" aria-label="Müşteri e-posta otomasyonu">
+  <div class="page-bar"><a class="back" href="#projeler"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Projeler</a><span class="where">n8n projesi</span></div>
+  <div class="page-body">
+    <p class="page-kicker">n8n, Google Sheets, Gmail</p>
+    <h1>Müşteri e-posta otomasyonu</h1>
+    <p class="intro">Google Sheets'teki müşteri listesini her sabah okuyup herkese satış sürecindeki durumuna uygun e-postayı Gmail üzerinden gönderen bir otomasyon.</p>
+    <h2>Nasıl çalışıyor</h2>
+    <ul class="points">
+      <li>Müşteriler beş duruma ayrılıyor; durumu değişen kişi bir sonraki çalışmada yeni durumuna ait e-postayı alıyor.</li>
+      <li>Her gönderimden sonra tabloya tarih yazılıyor, böylece aynı e-posta ikinci kez gitmiyor.</li>
+      <li>Gönderilemeyen kişi ertesi gün yeniden deneniyor, listenin kalanı etkilenmiyor.</li>
+      <li>Test modunda bütün e-postalar müşteriler yerine belirlenen test adresine gidiyor.</li>
+    </ul>
+    <ul class="tags" style="margin-top: 28px"><li>n8n</li><li>Google Sheets</li><li>Gmail</li><li>JavaScript</li></ul>
+    <div class="links"><a href="https://github.com/cananerva/n8n-email-automation" target="_blank" rel="noopener">GitHub'da incele</a></div>
+  </div>
+</article>
+
+<article class="page" id="p-n8n-destek" data-from="projeler" aria-label="Destek talebi sınıflandırma">
+  <div class="page-bar"><a class="back" href="#projeler"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Projeler</a><span class="where">n8n projesi</span></div>
+  <div class="page-body">
+    <p class="page-kicker">n8n, Gemini, Telegram</p>
+    <h1>Destek talebi sınıflandırma</h1>
+    <p class="intro">Gelen destek taleplerini Gemini ile kategori ve önceliğe ayıran, kaydeden ve acil olanları Telegram'dan bildiren bir otomasyon.</p>
+    <h2>Nasıl çalışıyor</h2>
+    <ul class="points">
+      <li>Eksik veya hatalı istekler modele gönderilmeden geri çevriliyor.</li>
+      <li>Modelin yanıtı yalnızca izin verilen değerleri içeriyorsa kabul ediliyor.</li>
+      <li>Gemini yanıt vermezse sınıflandırma anahtar kelime kurallarıyla sürüyor.</li>
+      <li>Her talep tabloya kaydediliyor ve gönderene bir talep numarası dönüyor.</li>
+    </ul>
+    <ul class="tags" style="margin-top: 28px"><li>n8n</li><li>Gemini API</li><li>Webhook</li><li>Telegram</li><li>JavaScript</li></ul>
+    <div class="links"><a href="https://github.com/cananerva/n8n-support-ticket-classifier" target="_blank" rel="noopener">GitHub'da incele</a></div>
+  </div>
+</article>
+
+<article class="page" id="p-n8n-deprem" data-from="projeler" aria-label="Deprem uyarı botu">
+  <div class="page-bar"><a class="back" href="#projeler"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Projeler</a><span class="where">n8n projesi</span></div>
+  <div class="page-body">
+    <p class="page-kicker">n8n, AFAD, Telegram</p>
+    <h1>Deprem uyarı botu</h1>
+    <p class="intro">AFAD verisini beş dakikada bir kontrol edip seçilen konumun çevresindeki depremleri Telegram'dan bildiren bir otomasyon.</p>
+    <h2>Nasıl çalışıyor</h2>
+    <ul class="points">
+      <li>AFAD yanıt vermezse veri USGS'ten alınıyor; iki kaynağın verisi ortak bir formata çevriliyor.</li>
+      <li>Depremin seçilen konuma uzaklığı haversine formülüyle hesaplanıyor, uzak ve küçük depremler eleniyor.</li>
+      <li>Bildirilen depremler saklanıyor, aynı deprem için tekrar mesaj gönderilmiyor.</li>
+    </ul>
+    <ul class="tags" style="margin-top: 28px"><li>n8n</li><li>AFAD API</li><li>USGS API</li><li>Telegram</li><li>JavaScript</li></ul>
+    <div class="links"><a href="https://github.com/cananerva/n8n-earthquake-alert-bot" target="_blank" rel="noopener">GitHub'da incele</a></div>
+  </div>
+</article>
+
+<article class="page" id="p-n8n-rapor" data-from="projeler" aria-label="GitHub haftalık raporu">
+  <div class="page-bar"><a class="back" href="#projeler"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Projeler</a><span class="where">n8n projesi</span></div>
+  <div class="page-body">
+    <p class="page-kicker">n8n, GitHub API, e-posta</p>
+    <h1>GitHub haftalık raporu</h1>
+    <p class="intro">Bir GitHub kullanıcısının geçen haftaki commit etkinliğini özetleyip her pazartesi sabahı e-postayla gönderen bir otomasyon.</p>
+    <h2>Nasıl çalışıyor</h2>
+    <ul class="points">
+      <li>Commitler günlere ve repolara göre dağılımıyla gösteriliyor, önceki haftayla karşılaştırılıyor.</li>
+      <li>Bir repo okunamazsa rapor yine gönderiliyor ve eksik veri olduğu belirtiliyor.</li>
+    </ul>
+    <ul class="tags" style="margin-top: 28px"><li>n8n</li><li>GitHub REST API</li><li>SMTP</li><li>JavaScript</li></ul>
+    <div class="links"><a href="https://github.com/cananerva/n8n-github-weekly-report" target="_blank" rel="noopener">GitHub'da incele</a></div>
   </div>
 </article>
 

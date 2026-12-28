@@ -8,7 +8,7 @@ The site is in Turkish.
 
 ## Contents
 
-- **Projects:** research projects on autonomous UAVs for wildfire detection, and course projects (age estimation from face images, certificate-based key distribution, a training management system, and an interactive balloon animation)
+- **Projects:** research projects on autonomous UAVs for wildfire detection, four n8n automation projects, and course projects (age estimation from face images, certificate-based key distribution, a training management system, and an interactive balloon animation)
 - **Experience:** T3 Foundation instructor mentor role, internships, and student club leadership
 - **Awards:** Idea4travel first place and Neova Sigorta Ideathon finalist
 - **Tools and languages:** technologies used in the projects, and language levels
